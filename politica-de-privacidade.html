@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade | William Torquato</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 110'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f0d98a'/%3E%3Cstop offset='35%25' stop-color='%23c9a96e'/%3E%3Cstop offset='100%25' stop-color='%237a5c2e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='110' height='110' rx='22' fill='%231a2e4a'/%3E%3Cpolygon points='55,5 101,30 101,80 55,105 9,80 9,30' fill='none' stroke='url(%23g)' stroke-width='4.5'/%3E%3Cpolygon points='55,16 90,35.5 90,74.5 55,94 20,74.5 20,35.5' fill='none' stroke='%23c9a96e' stroke-width='2.5'/%3E%3Ctext x='55' y='67' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='url(%23g)' font-style='italic'%3EWT%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;600&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #1a2e4a; --navy-light: #243d60;
+    --gold: #b8975a; --gold-light: #d4b483;
+    --cream: #f5f0e8; --cream-dark: #ede5d4;
+    --white: #ffffff; --text-dark: #1a1a2e; --text-mid: #3d4a5c; --text-light: #6b7a8d;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Source Sans 3', sans-serif; color: var(--text-dark); background: var(--cream); overflow-x: hidden; }
+
+  /* NAV */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(26,46,74,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(184,151,90,0.3); padding: 0 2rem; }
+  .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .nav-logo-wrap { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; }
+  .nav-logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .nav-logo-name { font-family: 'Cinzel', serif; font-size: 0.92rem; color: var(--white); letter-spacing: 0.1em; }
+  .nav-logo-sub { font-size: 0.65rem; color: var(--gold); letter-spacing: 0.13em; text-transform: uppercase; margin-top: 2px; }
+  .nav-back { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.3s; font-weight: 500; display: flex; align-items: center; gap: 0.5rem; }
+  .nav-back:hover { color: var(--gold); }
+  .nav-back svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+  /* HERO */
+  .page-hero { background: var(--navy); padding: 8rem 2rem 4rem; position: relative; overflow: hidden; }
+  .page-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 80% 50%, rgba(184,151,90,0.06) 0%, transparent 70%); }
+  .page-hero-inner { max-width: 800px; margin: 0 auto; position: relative; z-index: 1; }
+  .page-hero-eyebrow { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem; }
+  .page-hero-eyebrow-line { width: 30px; height: 1px; background: var(--gold); }
+  .page-hero-eyebrow span { color: var(--gold); font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; font-weight: 500; }
+  .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3rem); color: var(--white); line-height: 1.2; margin-bottom: 1rem; }
+  .page-hero h1 em { font-style: italic; color: var(--gold-light); }
+  .page-hero-meta { font-size: 0.85rem; color: rgba(255,255,255,0.4); letter-spacing: 0.08em; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+
+  /* CONTENT */
+  .content { max-width: 800px; margin: 0 auto; padding: 5rem 2rem 6rem; }
+
+  .section-block { margin-bottom: 3rem; }
+
+  .section-block h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--navy);
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--cream-dark);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .section-block h2::before {
+    content: '';
+    width: 4px;
+    height: 1.4rem;
+    background: var(--gold);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  .section-block h3 {
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    color: var(--navy);
+    margin: 1.25rem 0 0.6rem;
+    font-weight: 500;
+  }
+
+  .section-block p {
+    font-family: 'Lora', serif;
+    font-size: 0.97rem;
+    line-height: 1.9;
+    color: var(--text-mid);
+    margin-bottom: 1rem;
+  }
+
+  .section-block ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .section-block ul li {
+    font-family: 'Lora', serif;
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+    padding-left: 1.25rem;
+    position: relative;
+  }
+
+  .section-block ul li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 0.6rem;
+    top: 0.4rem;
+  }
+
+  .section-block a {
+    color: var(--navy);
+    text-decoration: underline;
+    text-decoration-color: rgba(184,151,90,0.4);
+    transition: color 0.3s;
+  }
+
+  .section-block a:hover { color: var(--gold); }
+
+  /* DESTAQUE */
+  .highlight-box {
+    background: var(--white);
+    border: 1px solid var(--cream-dark);
+    border-left: 3px solid var(--gold);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .highlight-box p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin: 0;
+  }
+
+  .highlight-box strong { color: var(--navy); }
+
+  /* CONTATO CARD */
+  .contato-card {
+    background: var(--navy);
+    padding: 2rem 2.5rem;
+    margin-top: 3rem;
+    border-top: 3px solid var(--gold);
+  }
+
+  .contato-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--white);
+    margin-bottom: 1.25rem;
+  }
+
+  .contato-card-links { display: flex; flex-direction: column; gap: 0.75rem; }
+
+  .contato-card-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color 0.3s;
+  }
+
+  .contato-card-link:hover { color: var(--gold); }
+
+  .contato-card-link svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1.5;
+    flex-shrink: 0;
+  }
+
+  /* DIVIDER */
+  .ornamental-divider { display: flex; align-items: center; gap: 1rem; margin: 2.5rem 0; }
+  .ornamental-divider::before, .ornamental-divider::after { content: ''; flex: 1; height: 1px; background: var(--cream-dark); }
+  .ornamental-divider span { color: var(--gold); font-size: 0.8rem; }
+
+  /* FOOTER */
+  footer { background: #111c2d; padding: 2rem; text-align: center; border-top: 1px solid rgba(184,151,90,0.15); }
+  footer p { color: rgba(255,255,255,0.25); font-size: 0.75rem; letter-spacing: 0.04em; line-height: 1.8; }
+  footer span { color: var(--gold); }
+
+  @media (max-width: 768px) {
+    .content { padding: 3rem 1.5rem 4rem; }
+  }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17020808010"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17020808010');
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute;pointer-events:none">
+  <defs>
+    <linearGradient id="gA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0d98a"/>
+      <stop offset="35%" stop-color="#c9a96e"/>
+      <stop offset="70%" stop-color="#b8975a"/>
+      <stop offset="100%" stop-color="#7a5c2e"/>
+    </linearGradient>
+    <linearGradient id="gB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#edd98a"/>
+      <stop offset="50%" stop-color="#c9a96e"/>
+      <stop offset="100%" stop-color="#9a7840"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo-wrap">
+      <svg width="38" height="38" viewBox="0 0 110 110" fill="none">
+        <polygon points="55,5 101,30 101,80 55,105 9,80 9,30" fill="none" stroke="url(#gA)" stroke-width="4.5" stroke-linejoin="round"/>
+        <polygon points="55,16 90,35.5 90,74.5 55,94 20,74.5 20,35.5" fill="none" stroke="url(#gB)" stroke-width="2.5" stroke-linejoin="round"/>
+        <text x="55" y="67" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="url(#gA)" font-style="italic" letter-spacing="-1">WT</text>
+      </svg>
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">William Torquato</span>
+        <span class="nav-logo-sub">Psicólogo Clínico · CRP 15/8081</span>
+      </div>
+    </a>
+    <a href="index.html" class="nav-back">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+      Voltar ao site
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">
+      <div class="page-hero-eyebrow-line"></div>
+      <span>Transparência e conformidade</span>
+    </div>
+    <h1>Política de<br><em>Privacidade</em></h1>
+    <div class="page-hero-meta">
+      williamtorquato.com.br · Última atualização: 22 de março de 2026
+    </div>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <div class="section-block">
+    <h2>1. Identificação do Responsável</h2>
+    <p>Este site é mantido por <strong>William Michaell dos Santos Torquato</strong>, psicólogo clínico registrado sob o CRP 15/8081, com endereço profissional na Av. Gov. Osman Loureiro, 3506, Sala 635, Mangabeiras, Maceió/AL, CEP 57.037-630.</p>
+    <p>Contato: <a href="mailto:williamtorquato.psi@gmail.com">williamtorquato.psi@gmail.com</a> | <a href="https://wa.me/5582981622319">(82) 98162-2319</a></p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>2. Quais Dados Coletamos</h2>
+
+    <h3>2.1 Dados fornecidos diretamente por você</h3>
+    <ul>
+      <li>Nome completo</li>
+      <li>Número de WhatsApp</li>
+      <li>Modalidade de atendimento de interesse (presencial ou online)</li>
+      <li>Mensagem ou descrição da demanda, quando enviada pelo formulário de contato</li>
+    </ul>
+
+    <h3>2.2 Dados coletados automaticamente</h3>
+    <ul>
+      <li>Endereço IP e dados de navegação (via cookies do próprio navegador)</li>
+      <li>Páginas visitadas e tempo de permanência no site</li>
+      <li>Dispositivo, navegador e sistema operacional utilizados</li>
+    </ul>
+
+    <div class="highlight-box">
+      <p><strong>Importante:</strong> Não coletamos dados sensíveis de saúde por meio deste site. Informações clínicas são tratadas exclusivamente no contexto do atendimento psicológico, conforme o Código de Ética Profissional do Psicólogo e a Resolução CFP nº 06/2019.</p>
+    </div>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>3. Para Que Usamos Seus Dados</h2>
+    <p>Os dados coletados são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Responder a solicitações de agendamento ou informações enviadas pelo formulário de contato</li>
+      <li>Entrar em contato para confirmar ou agendar consultas</li>
+      <li>Melhorar a experiência de navegação no site</li>
+      <li>Cumprir obrigações legais e regulatórias aplicáveis ao exercício da psicologia</li>
+    </ul>
+    <p>Seus dados não são utilizados para fins de marketing não solicitado, nem compartilhados com terceiros para fins comerciais.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>4. Compartilhamento de Dados</h2>
+    <p>Seus dados pessoais não são vendidos, cedidos ou compartilhados com terceiros, exceto nas seguintes hipóteses:</p>
+    <ul>
+      <li>Cumprimento de obrigação legal ou regulatória</li>
+      <li>Determinação judicial ou requisição de autoridade competente</li>
+      <li>Com seu consentimento expresso</li>
+    </ul>
+    <div class="highlight-box">
+      <p>Este site utiliza ferramentas de terceiros para funcionamento — como o <strong>Google Ads</strong> para veiculação de anúncios — que podem coletar dados de navegação conforme suas próprias políticas de privacidade. Recomendamos a leitura da <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>.</p>
+    </div>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>5. Uso de Cookies</h2>
+    <p>Este site pode utilizar cookies — pequenos arquivos de texto armazenados no seu dispositivo — para melhorar a experiência de navegação e mensurar o desempenho das páginas.</p>
+    <p>Você pode configurar seu navegador para recusar cookies ou para ser avisado quando cookies forem enviados. O bloqueio de cookies pode, em alguns casos, afetar o funcionamento de funcionalidades do site.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>6. Seus Direitos como Titular dos Dados</h2>
+    <p>Em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD)</strong>, você tem direito a:</p>
+    <ul>
+      <li>Confirmar a existência de tratamento dos seus dados</li>
+      <li>Acessar os dados que temos sobre você</li>
+      <li>Corrigir dados incompletos, inexatos ou desatualizados</li>
+      <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários</li>
+      <li>Revogar o consentimento, quando aplicável</li>
+      <li>Solicitar a portabilidade dos seus dados</li>
+    </ul>
+    <p>Para exercer qualquer um desses direitos, entre em contato pelo e-mail <a href="mailto:williamtorquato.psi@gmail.com">williamtorquato.psi@gmail.com</a>. Responderemos em até 15 dias úteis.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>7. Sigilo Profissional</h2>
+    <p>O sigilo das informações clínicas é garantido pelo <strong>Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005)</strong> e pela <strong>Lei Federal nº 5.766/1971</strong>. Nenhuma informação compartilhada no contexto do atendimento psicológico será divulgada sem seu consentimento expresso, exceto nas hipóteses legalmente previstas.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>8. Segurança dos Dados</h2>
+    <p>Adotamos medidas técnicas e organizacionais para proteger seus dados pessoais contra acesso não autorizado, perda, alteração ou divulgação indevida. O formulário de contato deste site utiliza transmissão segura (HTTPS).</p>
+    <p>Apesar dos cuidados adotados, nenhum sistema de transmissão ou armazenamento de dados é completamente seguro. Em caso de incidente de segurança que possa afetar seus direitos, você será notificado conforme determina a LGPD.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>9. Retenção dos Dados</h2>
+    <p>Os dados coletados pelo formulário de contato são retidos apenas pelo tempo necessário para atender à finalidade para a qual foram coletados ou para cumprir obrigações legais. Dados de navegação coletados automaticamente podem ser retidos por até 12 meses.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>10. Alterações nesta Política</h2>
+    <p>Esta política pode ser atualizada periodicamente. A data da última revisão está indicada no topo deste documento. Recomendamos sua leitura periódica.</p>
+  </div>
+
+  <div class="ornamental-divider"><span>✦</span></div>
+
+  <div class="section-block">
+    <h2>11. Contato</h2>
+    <p>Para dúvidas, solicitações ou reclamações relacionadas ao tratamento dos seus dados pessoais, entre em contato:</p>
+    <div class="contato-card">
+      <h3>Fale com o responsável</h3>
+      <div class="contato-card-links">
+        <a href="mailto:williamtorquato.psi@gmail.com" class="contato-card-link">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          williamtorquato.psi@gmail.com
+        </a>
+        <a href="https://wa.me/5582981622319" class="contato-card-link" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (82) 98162-2319
+        </a>
+        <div class="contato-card-link" style="cursor:default">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Av. Gov. Osman Loureiro, 3506, Sala 635 · Mangabeiras · Maceió/AL
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>William Michaell dos Santos Torquato</span> · CRP 15/8081 · Psicólogo Clínico · Maceió/AL</p>
+  <p style="margin-top:0.5rem">Sigilo profissional garantido conforme Código de Ética do CFP</p>
+</footer>
+
+</body>
+</html>
